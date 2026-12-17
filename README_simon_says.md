@@ -5,7 +5,7 @@ A handheld **Simon Says memory game** built on an Arduino Uno (ATmega328P). The 
 The firmware is bare-metal-style C/C++ with direct register access (ADC, Timer1 PWM, GPIO). It is built as a set of **six cooperating state machines on a 1 ms scheduler**, with no `delay()` calls anywhere, so the display, sound, joystick and menus all stay responsive at once.
 
 <!-- TODO: add a photo or GIF of the finished build -->
-![Simon Says build](docs/images/build.jpg)
+![Simon Says build](docs/images/Physicalbuild.jpg)
 
 ## Highlights
 
@@ -56,7 +56,7 @@ The firmware is bare-metal-style C/C++ with direct register access (ADC, Timer1 
 
 ## Wiring
 
-![Wiring diagram](docs/images/wiring_diagram.svg)
+![Wiring diagram](docs/images/wiring_diagram.png)
 
 | Function | Arduino pin |
 |---|---|
