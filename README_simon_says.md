@@ -56,7 +56,7 @@ The firmware is bare-metal-style C/C++ with direct register access (ADC, Timer1 
 
 ## Wiring
 
-![Wiring diagram](docs/images/wiring_diagram.png)
+![Wiring diagram](images/wiring_diagram.png)
 
 | Function | Arduino pin |
 |---|---|
